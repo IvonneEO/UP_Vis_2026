@@ -1,5 +1,7 @@
+streamlit
+statsbombpy
 pandas
 numpy
 matplotlib
 seaborn
-statsbomb
+mplsoccer
